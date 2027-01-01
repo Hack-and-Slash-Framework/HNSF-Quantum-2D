@@ -1,3 +1,10 @@
+# [1.22.0](https://github.com/Hack-and-Slash-Framework/HNSF-Quantum-2D/compare/v1.21.2...v1.22.0) (2027-01-01)
+
+
+### Features
+
+* AttackInstanceID for combat boxes ([6d04317](https://github.com/Hack-and-Slash-Framework/HNSF-Quantum-2D/commit/6d043175fedc85b667b5f7e24499420158265a54))
+
 ## [1.21.2](https://github.com/Hack-and-Slash-Framework/HNSF-Quantum-2D/compare/v1.21.1...v1.21.2) (2026-11-23)
 
 
