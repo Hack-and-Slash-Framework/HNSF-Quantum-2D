@@ -83,8 +83,15 @@ namespace HnSF.core.state.actions
             frame.Add(throwboxEntity, new Transform2D(){ Position = transform->Position + faceDir->TransformDirection(realOffset), Rotation = transform->Rotation + (realRotation * FP.Deg2Rad)});
             frame.Add(throwboxEntity, new Parented2D() { parent = entity, localOffset = faceDir->TransformDirection(realOffset), localRotation = realRotation });
             frame.Add(throwboxEntity, boxPhysicsCollider);
-            
             hitboxList.Add(throwboxEntity);
+            
+            if (frame.Unsafe.TryGetPointer<WithAttackInstanceId>(entity, out var parentWithAttackInstanceId))
+            {
+                frame.Add(throwboxEntity, new WithAttackInstanceId()
+                {
+                    id = parentWithAttackInstanceId->id
+                });
+            }
             return false;
         }
 
